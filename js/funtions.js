@@ -39,9 +39,10 @@ if (filtroGenero){
             '<td>'+libro.Año+'</td>'+
             '<td>'+libro.Genero+'</td>'+
             <td>
-                <button onclick="eliminarLibro(${libro.id})" class="btn-eliminar">Borrar</button>
-            </td>
-        `;
+                '<button onclick="eliminarLibro('+libro.id+')" class="btn-eliminar">Borrar</button>
+            '</td>'
+            `;
+        
         cuerpoTabla.appendChild(fila);
     });
 }
