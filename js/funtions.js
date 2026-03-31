@@ -14,7 +14,7 @@ function actualizarTodo() {
 function mostrarLibros() {
 
     if (!cuerpoTabla) return;
-let texto = ""
+let texto = "";
 if (inputBusqueda){
     texto = inputBusqueda.value.toLowerCase();
 }
@@ -34,7 +34,7 @@ if (filtroGenero){
     filtrados.forEach(libro => {
         const fila = document.createElement('tr');
         fila.innerHTML = `
-           `'<td>'+libro.Titulo+'</td>'+
+            '<td>'+libro.Titulo+'</td>'+
             '<td>'+libro.Autor+'</td>'+
             '<td>'+libro.Año+'</td>'+
             '<td>'+libro.Genero+'</td>'+
