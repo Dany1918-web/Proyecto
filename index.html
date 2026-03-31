@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogo de Libros Personales.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+      <div class="container">
+        <h1>Catalogo de Libros Personales</h1>
+      <div class="card">
+      
+        <h3>En este apartado podras registrar los libros leidos o por leer.</h3>                                                                                    
+<form action="" id="Libro">
+   <hr>
+      Título:<input type="text" id="Titulo" required>
+      <br>
+      Autor: <input type="text" id="Autor" required>
+      <br>
+      Año: <input type="number" id="Año" placeholder="Año" min="1000" max="2026" required>
+        <br>
+          <h3>Género:</h3>
+      <select name="Genero" id="Genero" required>
+  
+   <option value="">Selecciona Género</option>
+    <option value="Romance">Romance</option>
+    <option value="Poesia">Poesia</option>
+    <option value="Didactico">Didactico</option>
+    <option value="Fabula">Fabula</option>
+    <option value="ficcion">ficcion</option>
+
+     </select>
+</div>
+   <hr>
+         <input type="submit" value="Agregar libro">
+   <hr>
+</form>
+</div>
+
+<div class="controles">
+            <input type="text" id="buscar-titulo" placeholder="Buscar por título.">
+            <select name="Genero" id="filtro-genero">
+                <option value="todos">Todos los géneros</option>
+                <option value="Romance">Romance</option>
+                <option value="Poesia">Poesia</option>
+                <option value="Didactico">Didactico</option>
+                <option value="Fabula">Fabula</option>
+                <option value="ficcion">ficcion</option>
+            </select>
+        </div>
+            <div class="tabla-contenedor">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Título</th>
+                        <th>Autor</th>
+                        <th>Año</th>
+                        <th>Género</th>
+                        <th style="color: red;">Eliminar
+                    </tr>
+                </thead>
+                <tbody id="cuerpo-tabla"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="js/funtions.js"></script>
+</body>
+</html>
