@@ -14,13 +14,18 @@ function actualizarTodo() {
 function mostrarLibros() {
 
     if (!cuerpoTabla) return;
-
-    const texto = inputBusqueda ? inputBusqueda.value.toLowerCase() : "";
-    const generoSelec = filtroGenero ? filtroGenero.value : "todos";
+let texto = ""
+if (inputBusqueda){
+    texto = inputBusqueda.value.toLowerCase();
+}
+let generoSelec = "todos";
+if (filtroGenero){
+    generoSelec = filtroGenero.value;
+}
 
     cuerpoTabla.innerHTML = ''; 
 
-    const filtrados = libros.filter(l => {
+    const filtrados = libros.filter(function(l) {
         const porTitulo = l.Titulo.toLowerCase().includes(texto);
         const porGenero = generoSelec === 'todos' || l.Genero === generoSelec;
         return porTitulo && porGenero;
@@ -29,10 +34,10 @@ function mostrarLibros() {
     filtrados.forEach(libro => {
         const fila = document.createElement('tr');
         fila.innerHTML = `
-            <td>${libro.Titulo}</td>
-            <td>${libro.Autor}</td>
-            <td>${libro.Año}</td>
-            <td>${libro.Genero}</td>
+           `'<td>'+libro.Titulo+'</td>'+
+            '<td>'+libro.Autor+'</td>'+
+            '<td>'+libro.Año+'</td>'+
+            '<td>'+libro.Genero+'</td>'+
             <td>
                 <button onclick="eliminarLibro(${libro.id})" class="btn-eliminar">Borrar</button>
             </td>
